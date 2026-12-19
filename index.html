@@ -17,7 +17,7 @@
 </head>
 <body>
 <h1>Privacy policy — LFNY en order</h1>
-<p class="meta">Last updated: 2026-11-15 · Chrome extension “LFNY en order”</p>
+<p class="meta">Last updated: 2026-12-19 · browser extension “LFNY en order” (Chrome & Firefox)</p>
 
 <p><strong>LFNY en order does not collect, transmit, sell or share any personal data.</strong></p>
 
@@ -29,6 +29,9 @@
   <li>The matching episode page on <code>https://snl.fandom.com</code>, requested to obtain that
       episode's broadcast order. Only the episode page name is sent; no identifiers, no user data,
       and the request is made without credentials.</li>
+  <li>The manually verified broadcast order for an episode, from a public JSON file at
+      <code>https://agtamts.github.io/lfny-en-order-data/approved.json</code> (GitHub Pages). This
+      is a read-only GET with no identifiers, no user data, and no credentials.</li>
 </ul>
 
 <h2>What is stored</h2>
@@ -36,7 +39,9 @@
 <ul>
   <li>your manual order for an episode, if you reorder clips;</li>
   <li>the clip you last watched in each episode, so the panel can offer “resume”;</li>
-  <li>cached wiki responses (7 days) so the wiki is not requested on every page load.</li>
+  <li>cached wiki responses (7 days) so the wiki is not requested on every page load;</li>
+  <li>a cached copy of the verified-order JSON above (1 hour) so it isn't re-downloaded on every
+      page load.</li>
 </ul>
 <p>Removing the extension deletes all of it.</p>
 
